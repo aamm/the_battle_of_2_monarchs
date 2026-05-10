@@ -1,1 +1,3 @@
-# the_battle_of_2_monarchs
+# The Battle of 2 Monarchs
+
+Welcome to my game's page.
